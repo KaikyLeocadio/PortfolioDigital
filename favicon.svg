@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">KL — Kaiky Leocadio</title>
+  <defs>
+    <linearGradient id="g" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#15803D"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="#0B1220"/>
+  <path d="M9 48V16h8v12l10-12h10L24 31l14 17H28L17 34v14H9Zm33 0V16h8v25h10v7H42Z" fill="url(#g)"/>
+</svg>
